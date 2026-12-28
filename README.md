@@ -9,3 +9,4 @@ Open `index.html` in a browser. No build tools are required.
 The repository includes `.github/workflows/pages.yml`. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. The workflow publishes the site on pushes to `main`.
 
 The Practical 3 form is a browser-side demonstration only; it does not send or store submissions. Practical 1 asks you to record observations from your own browser Network panel.
+
